@@ -45,7 +45,7 @@ A full-stack **Job Portal** application built using the **MERN** stack, where us
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/alokrathod/Job-Portal.git
+   git clone 
    cd Job-Portal
    ```
 
